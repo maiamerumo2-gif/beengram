@@ -13,5 +13,7 @@ media/posts/*
 !media/posts/22560087_s.jpg
 !media/posts/22957190_s.jpg
 
+db.sqlite3
+
 .DS_Store
 .env
